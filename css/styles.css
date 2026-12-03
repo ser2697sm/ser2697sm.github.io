@@ -33,7 +33,7 @@ main {
 }
 
 section {
-  padding: 4rem 0;
+  padding: 2rem 0;
 }
 
 /* ===== Textos ===== */
@@ -155,7 +155,7 @@ html {
 /* ===== Títulos de sección ===== */
 section h2 {
   font-size: 1.75rem;
-  margin: 0 0 2rem;
+  margin: 0 0 1rem;
   padding-bottom: 0.5rem;
   display: inline-block;
 }
@@ -295,24 +295,24 @@ a:focus-visible {
   }
 
   nav ul {
-  display: none;
-  flex-direction: column;
-  width: 100%;
-  gap: 0;
-  padding-top: 1rem;
-}
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    padding-top: 1rem;
+  }
 
-nav ul.abierto {
-  display: flex;
-}
+  nav ul.abierto {
+    display: flex;
+  }
 
-nav ul a {
-  display: block;
-  padding: 0.75rem 0;
-}
+  nav ul a {
+    display: block;
+    padding: 0.75rem 0;
+  }
 
   section {
-  padding: 3rem 0;
+  padding: 1.5rem 0;
   }
 
   article {
