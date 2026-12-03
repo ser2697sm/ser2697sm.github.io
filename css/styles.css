@@ -18,11 +18,11 @@
 }
 
 body {
-    margin:0;
-    font-family: var(--fuente);
-    line-height: 1.6;
-    background-color: var(--color-fondo);
-    color: var(--color-texto);
+  margin: 0;
+  font-family: var(--fuente);
+  line-height: 1.6;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
 }
 
 /* ===== Contenido centrado ===== */
@@ -37,7 +37,9 @@ section {
 }
 
 /* ===== Textos ===== */
-h1,h2,h3 {
+h1,
+h2,
+h3 {
   line-height: 1.2;
 }
 
@@ -74,7 +76,7 @@ nav ul {
 }
 
 nav a {
-  color:var(--color-texto);
+  color: var(--color-texto);
   text-decoration: none;
 }
 
@@ -83,12 +85,12 @@ nav a:hover {
 }
 
 /* El nombre de la izquierda, un poco más destacado */
-nav>a {
+nav > a {
   font-weight: 700;
 }
 
 /* Que el menú fijo no tape los títulos al saltar a una sección */
-html{
+html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
@@ -127,7 +129,7 @@ html{
 }
 
 /* Enlaces como botones */
-.enlaces{
+.enlaces {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -160,7 +162,7 @@ section h2 {
 
 article {
   background-color: var(--color-superficie);
-  border:1px solid rgba(148, 163, 184, 0.15);
+  border: 1px solid rgba(148, 163, 184, 0.15);
   border-radius: 12px;
   padding: 1.5rem 2rem;
   margin-bottom: 1.5rem;
@@ -229,18 +231,71 @@ article li {
   color: var(--color-texto-suave);
 }
 
+/* ===== Sobre mí ===== */
+#sobre-mi p {
+  font-size: 1.05rem;
+  color: var(--color-texto-suave);
+}
 
+#sobre-mi strong {
+  color: var(--color-texto);
+}
 
+/* ===== Contacto ===== */
+#contacto {
+  text-align: center;
+}
 
+#contacto p {
+  color: var(--color-texto-suave);
+}
 
+address {
+  font-style: normal;
+}
 
+/* ===== Pie de página ===== */
+footer {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-top: 1px solid var(--color-superficie);
+  font-size: 0.9rem;
+  color: var(--color-texto-suave);
+}
 
+footer p {
+  margin: 0.25rem 0;
+}
 
+/* ===== Accesibilidad: foco visible con teclado ===== */
+a:focus-visible {
+  outline: 2px solid var(--color-acento);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
 
+/* ===== Móvil ===== */
+@media (max-width: 600px) {
+  nav {
+  flex-direction: column;
+  gap: 0.5rem;
+  }
 
+  nav ul {
+  gap: 1rem;
+  font-size: 0.9rem;
+  }
 
+  section {
+  padding: 3rem 0;
+  }
 
+  article {
+  padding: 1.25rem;
+  }
 
-
-
-
+  .foto-perfil {
+  width: 140px;
+  height: 140px;
+  }
+}
