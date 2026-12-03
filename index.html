@@ -9,12 +9,23 @@
       content="Portfolio de Sergio Martínez, desarrollador backend Java y Spring Boot."
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
   </head>
   <body>
     <header>
       <nav>
         <a href="#inicio">Sergio Martínez</a>
-        <ul>
+
+        <button
+          class="boton-menu"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          ☰
+        </button>
+
+        <ul id="menu">
           <li><a href="#sobre-mi">Sobre mí</a></li>
           <li><a href="#experiencia">Experiencia</a></li>
           <li><a href="#habilidades">Habilidades</a></li>
@@ -278,18 +289,7 @@
       </section>
     </main>
     <footer>
-      <p>© 2026 Sergio Martínez</p>
-
-      <p>
-        Hecho a mano con HTML, CSS y JavaScript ·
-        <a
-          href="https://github.com/ser2697sm/ser2697sm.github.io"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Ver código
-        </a>
-      </p>
+      <p>© <span id="anio"></span> Sergio Martínez</p>
     </footer>
   </body>
 </html>

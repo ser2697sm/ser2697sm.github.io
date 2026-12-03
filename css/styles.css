@@ -274,17 +274,42 @@ a:focus-visible {
   border-radius: 4px;
 }
 
+/* ===== Botón del menú (oculto en escritorio) ===== */
+.boton-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--color-texto);
+  font-size: 1.75rem;
+  cursor: pointer;
+}
+
 /* ===== Móvil ===== */
 @media (max-width: 600px) {
   nav {
-  flex-direction: column;
-  gap: 0.5rem;
+  flex-wrap: wrap;
+  }
+
+  .boton-menu {
+    display: block;
   }
 
   nav ul {
-  gap: 1rem;
-  font-size: 0.9rem;
-  }
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  gap: 0;
+  padding-top: 1rem;
+}
+
+nav ul.abierto {
+  display: flex;
+}
+
+nav ul a {
+  display: block;
+  padding: 0.75rem 0;
+}
 
   section {
   padding: 3rem 0;
