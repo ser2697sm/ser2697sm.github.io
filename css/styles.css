@@ -17,7 +17,7 @@
   box-sizing: border-box;
 }
 
-body{
+body {
     margin:0;
     font-family: var(--fuente);
     line-height: 1.6;
@@ -41,6 +41,79 @@ h1,h2,h3 {
   line-height: 1.2;
 }
 
-a{
+a {
   color: var(--color-acento);
 }
+
+/* ===== Cabecera y menú ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-superficie);
+}
+
+nav {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color:var(--color-texto);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--color-acento);
+}
+
+/* El nombre de la izquierda, un poco más destacado */
+nav>a {
+  font-weight: 700;
+}
+
+/* Que el menú fijo no tape los títulos al saltar a una sección */
+html{
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
